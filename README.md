@@ -23,7 +23,7 @@ Guidelines for marking packages as broken:
   but should be patched in the repo data and be marked unbroken later.
 * In some cases where the number of users of a package is small or it is used by
   the maintainers only, we can allow packages to be marked broken more liberally.
-* You can use `pixi run find-name {matchspec}` to get a list of filenames matching given spec.
+* You can use `pixi run find-filenames {matchspec}` to get a list of filenames matching given spec.
 * We (`conda-forge/core`) try to make a decision on these requests within 24 hours.
 
 
@@ -81,11 +81,6 @@ Certain CI resources are opt-in only. If you want to request access to these res
 submit a PR adding your feedstock name to a new `.yml` file in `requests` folder.
 
 Available opt-in resources:
-
-### [Travis CI](https://www.travis-ci.com)
-
-- `action` key: `travis`
-- Example `examples/example-travis.yml`
 
 ### Larger runners for Github Actions
 
